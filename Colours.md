@@ -46,16 +46,19 @@ The user interface uses a simple colour palette to simplify the user experience 
 .red-line {border-color: #D92231 !important;}
 .ochre-line {border-color: #B76603 !important;}
 
-/** Faculty Colour Classes **/
+## Faculty Colour Classes
 
-.foa - #327B8C !important;}
-.foa-line {border-color: #327B8C !important;}
-.foa-text {color: #327B8C !important;}
+Faculty of Arts & Education - #327B8C
+- ```foa```
+- ```foa-line``` 
+- ```foa-text``` 
 
-.fob {color: #fff !important; background-color: #1647AD !important;}
-.fob-line {border-color: #1647AD !important;}
-.fob-text {color: #1647AD !important;}
+Faculty of Business, Behavioural & Justice Studies - #1647AD
+- ```fob``` 
+- ```fob-line```
+- ```fob-text```
 
-.fos {color: #fff !important; background-color: #9CBB15 !important;}
-.fos-line {border-color: #9CBB15 !important;}
-.fos-text {color: #9CBB15 !important;}
+Faculty of Science - #9CBB15
+- ```fos```
+- ```fos-line```
+- ```fos-text```
