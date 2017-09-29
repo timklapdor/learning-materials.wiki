@@ -2,15 +2,15 @@
 
 The user interface uses a simple colour palette to simplify the user experience and draw the user to focus on the content. The aims is to make the user interface become a background object rather than a focal point. 
  
-```csu-primary``` - #D92231
-```csu-secondary``` - #347EA4
-```csu-warning``` - #FFDC0B 
-```csu-success``` - #318700
-```csu-grey-nav``` - #414141 
-```csu-grey-item``` - #717171 
-```csu-grey-hover``` - #E6E6E6 
-```csu-grey-page``` - #f8f8f8
-```csu-highlight-subtle``` - #FCF8E3
+- ```csu-primary``` - #D92231
+- ```csu-secondary``` - #347EA4
+- ```csu-warning``` - #FFDC0B 
+- ```csu-success``` - #318700
+- ```csu-grey-nav``` - #414141 
+- ```csu-grey-item``` - #717171 
+- ```csu-grey-hover``` - #E6E6E6 
+- ```csu-grey-page``` - #f8f8f8
+- ```csu-highlight-subtle``` - #FCF8E3
 
 ## CSU Learning Palette
 
