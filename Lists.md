@@ -23,6 +23,8 @@ OR
 </ul>
 ```
 
+## Modifiers
+
 These basic lists can be modified to produce "fancylists" - items that use the structure of a list to display content in a different way. These include:
 
 - **Step Lists** - adds the word ```STEP``` before each item in an ordered list with the ```step-list``` class
