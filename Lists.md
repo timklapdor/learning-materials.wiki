@@ -23,4 +23,9 @@ OR
 </ul>
 ```
 
+These basic lists can be modified to produce "fancylists" - items that use the structure of a list to display content in a different way. These include:
 
+- **Step Lists** - adds the word ```STEP``` before each item in an ordered list
+- 
+
+Fancy Lists can be coloured using the ```fancylist-xxxx``` class and using the [[Colours]] list to specify the correct colour.  
