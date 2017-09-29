@@ -6,13 +6,14 @@ A number of modifier have been created to apply underlines, colours, weight and 
 
 These include:
 
-- UPPERCASE TRANSFORM
-- Capitalise Transform
-- lowercase transform
-- Underline
-- small text transform
-- smaller text transform
-- heavy text transform
-- light text transform
-- indent applied
-- cite with indent applied
+- Colour - add class from the [[Colours]] list
+- Underline - add ```underline``` class
+- To colour Underline - add class from the [[Colours|Line Colours]] list
+- UPPERCASE TRANSFORM - add ```uppercase``` class
+- Capitalise Transform - add ```capitalise``` class
+- lowercase transform - add ```lowercase``` class
+- small text transform - add ```small-text``` class
+- smaller text transform - add ```smaller-text``` class
+- heavy text transform - add ```heavy-text``` class
+- light text transform - add ```light-text``` class
+- indent applied - add ```indent``` class
