@@ -10,5 +10,5 @@
 
 #### Coloured text is incorrect
 - To add colour to a paragraph use the class “XXXX-TEXT” class
-- To add to just a selection use a SPAN around text and the same class or attach to ```<strong>``` or ``<em>```
+- To add to just a selection use a SPAN around text and the same class or attach to ```<strong>``` or ```<em>```
 
