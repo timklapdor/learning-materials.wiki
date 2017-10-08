@@ -15,7 +15,7 @@
 
 ## Common Issues
 
-- Headings
+- [Headings](#body-text)
 - Body Text
 - Lists 
 - Videos
