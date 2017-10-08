@@ -15,11 +15,11 @@
 
 ## Common Issues
 
-- [Headings](#body-text)
-- Body Text
-- Lists 
-- Videos
-- Content Alignment
+- [Headings](#headings)
+- [Body Text](#body-text)
+- [Lists](#lists) 
+- [Videos](#videos)
+- [Content Alignment](#content-alignment)
 
 ## Headings
 
