@@ -1,6 +1,6 @@
 Welcome to the learning-materials wiki!
 
-- [[Common Formatting Issues]] in Blackboard
+- [[1. Common Formatting Issues]] in Blackboard
 
 This wiki will help document how to use and employ the various styles and HTML included in this project. 
 
