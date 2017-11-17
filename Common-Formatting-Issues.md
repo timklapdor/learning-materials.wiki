@@ -89,7 +89,7 @@ Another solution would be to use a text editor like Atom and use a find and repl
 
 #### Remove empty tags - use HTML Cleaner
 
-You can use the same steps above in HTML Cleaner and in the checklist make sure you tick ```Remove empty tags``` and ```Remove tags with one &amp;nbsp;```
+You can use the same steps above in HTML Cleaner and in the checklist make sure you tick ```Remove empty tags``` and ```Remove tags with one &nbsp;```
 
 ## Toolkit
 
