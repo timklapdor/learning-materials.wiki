@@ -59,6 +59,7 @@ The changes directly address some of the shortcomings of previous iterations of 
 
 - Check to see if container element has a width set (in the HTML check to see if there is a ```width="XXX"``` attribute) - remove to see if it resolves
 - PRE tag can come across when copying and pasting - remove and change to correct markup - Use correct markup P or H1-H6
+- Check to see if there are additional classes that may be creating a conflict - Remove additional classes
 
 ## Quick Fixes
 
@@ -99,3 +100,7 @@ The following tools are useful for fixing the issues outlined above.
 - CSSout - http://uimagine.edu.au/cssout/ 
 - HTML Cleaner - https://html-cleaner.com/ 
 - Atom Editor - https://atom.io
+- Browser Developer Tools - Browsers that come with a range of tools that allow you to see and manipulate code in a non-destructive way. They allow you to identify and diagnose problems before getting into the nitty gritty of editing code. To turn on Developer Tools:
+    - Firefox: Menu ➤ Toggle Tools, or Tools ➤ Web Developer ➤ Toggle Tools.
+    - Chrome: View ➤ Developer ➤ Developer Tools.
+    - Safari: Develop ➤ Show Web Inspector.
