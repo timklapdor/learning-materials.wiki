@@ -25,14 +25,14 @@ The changes directly address some of the shortcomings of previous iterations of 
 - Blank tags (HTML without any content ```<p> </p>```) or line breaks (```</br>```) were used to create space between elements - Remove Them
 
 #### Text going out of bounds of page
-- Check to see if container is has a width set - remove to see if it resolves
+- Check to see if container is has a width set (in the HTML check to see if there is a ```width="XXX"``` attribute - Remove to see if it resolves
 - Text is in a ```<pre>``` tag - change to correct markup - ```<p>``` or ```<H1-H6>```
 
 #### Referencing is incorrect and not indented
 - Just add the new ```class=“APA”``` to you paragraph tags for each reference 
 
 #### Coloured text is incorrect
-- To add colour to a paragraph add ```class=“XXXX-TEXT”``` to the ```<p>``` tag
+- To add colour to a paragraph add ```class=“CSU-XXXX-TEXT”``` to the ```<p>``` tag. (List of colours](http://uimagine.edu.au/interact2-theme/guide/docs/new-colours.html)
 - To add to just a selection use a ```<span>``` around text and the same class or attach to ```<strong>``` or ```<em>```
 
 ## Lists
