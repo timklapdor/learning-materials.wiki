@@ -32,14 +32,14 @@ The changes directly address some of the shortcomings of previous iterations of 
 - Just add the new ```class=“APA”``` to you paragraph tags for each reference 
 
 #### Coloured text is incorrect
-- To add colour to a paragraph add ```class=“CSU-XXXX-TEXT”``` to the ```<p>``` tag. (List of colours](http://uimagine.edu.au/interact2-theme/guide/docs/new-colours.html)
+- To add colour to a paragraph add ```class=“CSU-XXXX-TEXT”``` to the ```<p>``` tag. [List of colours](http://uimagine.edu.au/interact2-theme/guide/docs/new-colours.html)
 - To add to just a selection use a ```<span>``` around text and the same class or attach to ```<strong>``` or ```<em>```
 
 ## Lists
 
 #### Incorrect spacing and alignment
 
-- The list may not be marked up as a list  with UL or OL tags.
+- The list may not be marked up as a list. Some lists were just created using ```–``` or ```•``` characters instead of being marked up semantically as lists using ```<ul>, <ol> & <li>``` tags.
 
 #### Extra Bullet points or symbols
 
