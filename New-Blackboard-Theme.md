@@ -1,6 +1,8 @@
-# Common Formatting Issues
+The new Interact2 theme has been developed to improve the readability and visual design of online learning at CSU. While in many areas the change is merely cosmetic the new theme does focus some attention on the content area and seeks to improve overall the student experience when engaging content within the site. **These changes will affect visual aspects of content and layout** but the changes are aimed at improving the overall experience and to bring Interact2 up to modern web standards for accessibility and readability. 
 
-## Common Issues
+The changes directly address some of the shortcomings of previous iterations of Interact2 - lack of proper spacing, semantic markup and lack of visual appeal. To address these issues across the board you may find isolated visual inconsistencies and changes. The following list provides information around common formatting issues you may encounter and how they can be resolved.  
+
+## Common Formatting Issues
 
 - [Headings](#headings)
 - [Body Text](#body-text)
@@ -20,7 +22,7 @@
 ## Body Text
 
 #### Extra spacing and/or incorrect spacing between elements
-- Blank tags were used to create space between elements - remove them
+- Blank tags (HTML without any content ```<p> </p>```) or line breaks (```</br>```) were used to create space between elements - Remove Them
 
 #### Text going out of bounds of page
 - Check to see if container is has a width set - remove to see if it resolves
