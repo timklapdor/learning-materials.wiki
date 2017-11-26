@@ -25,7 +25,7 @@ The changes directly address some of the shortcomings of previous iterations of 
 - Blank tags (HTML without any content ```<p> </p>```) or line breaks (```</br>```) were used to create space between elements - Remove Them
 
 #### Text going out of bounds of page
-- Check to see if container is has a width set (in the HTML check to see if there is a ```width="XXX"``` attribute - Remove to see if it resolves
+- Check to see if container is has a width set (in the HTML check to see if there is a ```width="XXX"``` attribute) - Remove to see if it resolves
 - Text is in a ```<pre>``` tag - change to correct markup - ```<p>``` or ```<H1-H6>```
 
 #### Referencing is incorrect and not indented
@@ -43,9 +43,8 @@ The changes directly address some of the shortcomings of previous iterations of 
 
 #### Extra Bullet points or symbols
 
-- The list may have included extra bullets - remove
-- The list is not a list and has been incorrectly tag
-
+- The list may have included extra bullets as characters ```–``` or ```•``` - Remove
+- The list is not a list but a set of paragraphs or line breaks. Ensure that the list is marked up correctly using  ```<ul>, <ol> & <li>``` tags. 
 
 ## Videos
 
@@ -58,7 +57,7 @@ The changes directly address some of the shortcomings of previous iterations of 
 
 #### Content goes outside of container - content looks cut off or requires side scroll
 
-- Check to see if container element has a width set - remove to see if it resolves
+- Check to see if container element has a width set (in the HTML check to see if there is a ```width="XXX"``` attribute) - remove to see if it resolves
 - PRE tag can come across when copying and pasting - remove and change to correct markup - Use correct markup P or H1-H6
 
 ## Quick Fixes
@@ -77,7 +76,7 @@ Removing existing inline styles can fix many formatting issues. Using [CSSout](h
 
 #### Remove extra tags - use HTML Cleaner or Find and Replace in text editor
 
-Another common problem are extra span and p tags littering the HTML. [HTML Cleaner](https://html-cleaner.com/) does an excellent job of cleaning out these issues. 
+Another common problem are extra ```<span>``` and ```<p>``` tags littering the HTML. [HTML Cleaner](https://html-cleaner.com/) does an excellent job of cleaning out these issues. 
 
 1. Open up the HTML view in Interact2
 2. Select all the text in the window - or the relevant section
