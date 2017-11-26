@@ -1,1 +1,0 @@
-Can we add something about making images more responsive? Use the @x2 image + bigger compression trick
