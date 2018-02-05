@@ -16,9 +16,13 @@ The changes directly address some of the shortcomings of previous iterations of 
 
 ## Text Sizes
 
+#### Changing font sizes in the WYSIWYG menu doesn't change text size. 
+
+- Font sizes are now applied to the HTML element, rather than individual lines or blocks of text. This allows a the font size to adapt to the screen size to improve readability across all size screens. So font size is now dictated by HTML elements - ```p, h1, h2, h3, h4, h5, h6``` tags. You can modify elements using one of the [named text modifiers](http://uimagine.edu.au/interact2-theme/guide/components/detail/text.html) included in the theme - but these need to be applied in the HTML rather than in the WYSIWYG editor at the moment 
+
 ## Font Choices
 
-#### Selecting different fonts doesn't change the visible text.
+#### Selecting different fonts in the WYSIWYG menu doesn't change the visible text.
 
 - The font's used in Interact2's new theme limit the font choice to provide more consistency across devices and platforms. The new default font is Source Sans Pro and will be applied to all text within Interact2 and overwrite existing settings. This needs to occur because the existing system does not cater for multiple platforms, especially mobile.
 - In cases where a font is required it can manually be forced to display by applying an ```!important``` to the attribute in the relevant span tag e.g. ```<span style="font-family: "Font Name" !important;">```.
