@@ -25,7 +25,7 @@ The changes directly address some of the shortcomings of previous iterations of 
 #### Selecting different fonts in the WYSIWYG menu doesn't change the visible text.
 
 - The font's used in Interact2's new theme limit the font choice to provide more consistency across devices and platforms. The new default font is Source Sans Pro and will be applied to all text within Interact2 and overwrite existing settings. This needs to occur because the existing system does not cater for multiple platforms, especially mobile.
-- In cases where a font is required it can manually be forced to display by applying an ```!important``` to the attribute in the relevant span tag e.g. ```<span style="font-family: "Font Name" !important;">```.
+- In cases where a font is required it can manually be forced to display by applying an ```!important``` to the attribute in the relevant span tag e.g. ```<span style="font-family: "Font Name" !important;">```. **It is important to note that referencing fonts in this manner doesn't necessarily mean they will appear on the users screen. Font's used this way are dependant on the user having them installed on their local machine.**
 
 ## Headings
 
@@ -33,6 +33,7 @@ The changes directly address some of the shortcomings of previous iterations of 
 
 - Heading may not actually be marked up as a heading in HTML. Check to see if it’s using a proper ```H1-H6``` tag.
 - Remove inline styles or extra tags (like ```<span>```) which may be causing conflict.
+- There maybe a nesting problem (too many tags present in the code) that's preventing the correct size being applied. If this occurs you may need to [log an issue](https://github.com/timklapdor/learning-materials/issues) to have it resolved. 
 
 ## Body Text
 
