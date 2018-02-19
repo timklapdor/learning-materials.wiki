@@ -13,7 +13,7 @@ max-width: 90%;
 }
 ```
 
-### Remove hover issue with Hidden icon
+#### Remove hover issue with Hidden icon
 
 - Hover over Hidden icon would swap to chevron. Removed background position from here:
 ```
