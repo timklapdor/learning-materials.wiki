@@ -12,3 +12,14 @@ min-width: 50%;
 max-width: 90%;
 }
 ```
+
+### Remove hover issue with Hidden icon
+
+- Hover over Hidden icon would swap to chevron. Removed background position from here:
+```
+.courseMenu li:hover, .submenu li:hover, #courseMenuPalette div.navPaletteContent ul li a span:hover {
+    color: #1a1a1a !important;
+    background-position: -28px -142px !important; 
+    background-color: #E0E0E0 !important;
+}
+```
