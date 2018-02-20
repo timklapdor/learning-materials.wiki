@@ -23,3 +23,12 @@ max-width: 90%;
     background-color: #E0E0E0 !important;
 }
 ```
+
+#### Fixed table border issue
+
+- Table borders were being removed as the default. Deleted:
+```
+#containerdiv .vtbegenerated td {
+  border: 0; 
+}
+```
