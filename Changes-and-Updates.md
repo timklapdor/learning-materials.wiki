@@ -37,3 +37,8 @@ max-width: 90%;
   border: 0; 
 }
 ```
+
+### Bugs and Positioning Fixes
+
+- Weird background repetition in Grade Centre fixed
+- Current date and time obscured in test centre feedback
