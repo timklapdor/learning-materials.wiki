@@ -42,3 +42,4 @@ max-width: 90%;
 
 - Weird background repetition in Grade Centre fixed
 - Current date and time obscured in test centre feedback
+- Scaling of images in tables - created a few catches for mobile screens where images were being shrunk.
