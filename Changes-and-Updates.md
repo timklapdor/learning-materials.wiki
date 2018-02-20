@@ -1,8 +1,9 @@
 ### Production v1.1
 
-#### Changes to font sizing
+#### Changes to Text
 - Tweak to responsive font sizing - expansion of media queries set for larger screen sizes. 
 - Changes to heading level sizes - provide greater difference between font sizes. 
+- Added serif font class if serif text is required. 
 
 #### Allow Indenting in WYSIWYG
 - Remove ```!important``` from element margins to allow the use of indent tool in WYSIWYG.
