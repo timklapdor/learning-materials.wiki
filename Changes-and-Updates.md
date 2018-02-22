@@ -1,42 +1,27 @@
 ### Production v1.1
 
+#### Change to Content Area
+- From feedback the content area is now wider. Set to take 100% of the screen except on larger screen where it scale up to 55-70em. 
+
 #### Changes to Text
 - Tweak to responsive font sizing - expansion of media queries set for larger screen sizes. 
 - Changes to heading level sizes - provide greater difference between font sizes. 
 - Added serif font class if serif text is required. 
+- Allow Indenting in WYSIWYG
+- Font sizing now based on removing only absolute font sizes - which means sizing can be done via the WYSIWYG via the EM and % values.
+- APA referencing is possible. Instead of using blockquote - select the paragraph, indent it using the button in the Editor and then use the CSS button to set Line Height to 2.
 
-#### Allow Indenting in WYSIWYG
-- Remove ```!important``` from element margins to allow the use of indent tool in WYSIWYG.
 
 #### Description in Discussions was too narrow.
 - Add allow Description area in Discussions to be larger: 
 
-```
-.inventory>tbody tr th + td{
-min-width: 50%;
-max-width: 90%;
-}
-```
-
 #### Remove hover issue with Hidden icon
 
 - Hover over Hidden icon would swap to chevron. Removed background position from here:
-```
-.courseMenu li:hover, .submenu li:hover, #courseMenuPalette div.navPaletteContent ul li a span:hover {
-    color: #1a1a1a !important;
-    background-position: -28px -142px !important; 
-    background-color: #E0E0E0 !important;
-}
-```
 
 #### Fixed table border issue
 
 - Table borders were being removed as the default. Deleted:
-```
-#containerdiv .vtbegenerated td {
-  border: 0; 
-}
-```
 
 ### Bugs and Positioning Fixes
 
