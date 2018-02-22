@@ -11,6 +11,10 @@
 - Font sizing now based on removing only absolute font sizes - which means sizing can be done via the WYSIWYG via the EM and % values.
 - APA referencing is possible. Instead of using blockquote - select the paragraph, indent it using the button in the Editor and then use the CSS button to set Line Height to 2.
 
+#### Print CSS
+- Set page width as A4 and adjust margins to that content is printing full width. 
+- Documents printed directly from the Browser should now use that.
+- Removed page breaks on tables and other elements that were creating long documents.
 
 #### Description in Discussions was too narrow.
 - Add allow Description area in Discussions to be larger: 
