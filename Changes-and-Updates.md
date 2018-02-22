@@ -10,6 +10,9 @@
 - Allow Indenting in WYSIWYG
 - Font sizing now based on removing only absolute font sizes - which means sizing can be done via the WYSIWYG via the EM and % values.
 - APA referencing is possible. Instead of using blockquote - select the paragraph, indent it using the button in the Editor and then use the CSS button to set Line Height to 2.
+- Added Serif option via CSS Class (which we hope can be added to WYSIWYG in the future) via ```font-serif```
+- Change to content area may bring back issues around readability. Have added CSS class ```reading``` that sets may width of element at 37em. Can be used on individual areas or on a wrapper DIV.
+
 
 #### Print CSS
 - Set page width as A4 and adjust margins to that content is printing full width. 
