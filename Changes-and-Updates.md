@@ -13,7 +13,6 @@
 - Added Serif option via CSS Class (which we hope can be added to WYSIWYG in the future) via ```font-serif```
 - Change to content area may bring back issues around readability. Have added CSS class ```reading``` that sets may width of element at 37em. Can be used on individual areas or on a wrapper DIV.
 
-
 #### Print CSS
 - Set page width as A4 and adjust margins to that content is printing full width. 
 - Documents printed directly from the Browser should now use that.
@@ -28,10 +27,17 @@
 
 #### Fixed table border issue
 
-- Table borders were being removed as the default. Deleted:
+- Table borders were being removed as the default. 
+
+#### Announcement issues on Mobile
+- Resolved issues where text was overlaid and unreadable. 
 
 ### Bugs and Positioning Fixes
 
 - Weird background repetition in Grade Centre fixed
 - Current date and time obscured in test centre feedback
-- Scaling of images in tables - created a few catches for mobile screens where images were being shrunk.
+- Scaling of images in tables - created a few catches for mobile screens where images were being shrunk
+- Drop down menus obscuring text
+- Maths editor being hidden
+- Visual inconsistencies with buttons
+- Check box and radio button alignment
